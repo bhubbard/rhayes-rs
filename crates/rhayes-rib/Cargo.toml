@@ -1,0 +1,14 @@
+[package]
+name = "rhayes-rib"
+description = "RenderMan Interface Bytestream (RIB) parser and writer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rhayes-core.workspace = true
+log.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

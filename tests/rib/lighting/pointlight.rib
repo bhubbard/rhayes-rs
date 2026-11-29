@@ -1,0 +1,39 @@
+##RenderMan RIB-Structure 1.1
+version 3.03
+Format 200 200 1
+Display "pointlight.png" "file" "rgba"
+Projection "perspective" "fov" 45
+TransformBegin
+    Rotate 20 1 0 0
+    Translate 0 0 -4
+    WorldBegin
+        # Point light positioned above center to show radial falloff
+        LightSource "pointlight" "intensity" 1.2 "from" [0 1.5 0]
+        Surface "plastic"
+        # Ground plane
+        AttributeBegin
+            Color [1.0 0.25 0.1]
+            Surface "plastic"
+            Polygon "P" [ -2 -0.5 -1.5
+                          -2 -0.5 1.5
+                           2 -0.5 1.5
+                           2 -0.5 -1.5
+                          ]
+        AttributeEnd
+        # Row of spheres to show point light falloff
+        AttributeBegin
+            Color [0.8 0.8 0.8]
+            Translate -1 0 0
+            Sphere 0.5 -0.5 0.5 360
+        AttributeEnd
+        AttributeBegin
+            Color [0.8 0.8 0.8]
+            Sphere 0.5 -0.5 0.5 360
+        AttributeEnd
+        AttributeBegin
+            Color [0.8 0.8 0.8]
+            Translate 1 0 0
+            Sphere 0.5 -0.5 0.5 360
+        AttributeEnd
+    WorldEnd
+TransformEnd

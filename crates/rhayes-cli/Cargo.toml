@@ -1,0 +1,36 @@
+[package]
+name = "rhayes-cli"
+description = "Command-line tools for rhayes: render, shader, sldis, catrib, scene2rib"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rhayes-core.workspace = true
+rhayes-sl.workspace = true
+rhayes-rib.workspace = true
+rhayes-ri.workspace = true
+log.workspace = true
+
+[[bin]]
+name = "render"
+path = "src/bin/render.rs"
+
+[[bin]]
+name = "shader"
+path = "src/bin/shader.rs"
+
+[[bin]]
+name = "sldis"
+path = "src/bin/sldis.rs"
+
+[[bin]]
+name = "catrib"
+path = "src/bin/catrib.rs"
+
+[[bin]]
+name = "scene2rib"
+path = "src/bin/scene2rib.rs"
+
+[lints]
+workspace = true

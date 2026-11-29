@@ -1,0 +1,16 @@
+[package]
+name = "rhayes-ri"
+description = "RenderMan Interface (Ri*) state management and REYES rendering pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rhayes-core.workspace = true
+rhayes-sl.workspace = true
+rhayes-rib.workspace = true
+log.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
